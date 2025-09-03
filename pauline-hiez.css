@@ -1,0 +1,44 @@
+h1 {
+text-align: center;
+font-size: 100px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+color: rgb(10, 63, 113);
+}
+
+h1 {
+  text-shadow: 2px 2px 5px rgb(15, 2, 47);
+}
+
+body
+{
+background-image: url(phare.jpg);
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.sous-titres {
+color: rgb(5, 38, 95);
+font-size: 50px;
+justify-content: center;
+display: flex;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+ul
+{
+font-size: 25px;
+color: rgb(0, 5, 7);
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lien
+{
+justify-content: center;
+display: flex;
+line-height: 1.8;
+}
+
+
+

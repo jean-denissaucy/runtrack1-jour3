@@ -1,0 +1,52 @@
+.nom{
+    color:blue;
+    font-size: x-large;
+    line-height: 100px;
+    text-shadow: 10px 10px 10px;
+    
+}
+
+.bali{
+    background-image: url('mario.jpg');
+}
+.opasiti{
+    background-color: rgba(240, 248, 255, 0.468);
+}
+h1{
+    text-align: center;
+    text-shadow: 8px 8px 8px;
+}
+.mario-champi{
+    position: relative;
+    animation-name: mario-champi;
+    animation-iteration-count: infinite;
+    animation-duration: 20s;
+    
+}
+@keyframes mario-champi {
+    0% { 
+        left: 0px;
+        top: -300px;
+        
+    }
+    25% {
+        left: 1600px;
+        top: 0px;
+    }
+
+    50% {
+        left: 1600px;
+        top: 200px;
+    }
+    75%{
+        left: 0px;
+        top: 200px;
+    }
+    100%{
+        left:0px;
+        top: 0px;
+    }
+   
+}
+
+

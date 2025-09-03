@@ -1,0 +1,31 @@
+.nom {
+text-align: center;
+text-shadow: 5px 8px 5px #b31b1b84;
+
+}
+.p {
+    text-shadow: 8px 5px 10px rgb(16, 4, 4);
+    text-align: center;
+}
+.ul {
+    text-align: center;
+    color: blue;
+    text-shadow: 25px 5px 10pxS aqua;
+}
+h2 {
+    text-align: center;
+    color: rgb(162, 9, 9);
+    text-shadow: 8px 8px 10px black;
+}
+h3{
+    color: aqua;
+    text-align: center;
+    text-shadow: 6px 6px 6px black;
+}
+h4{
+    text-align: center;
+}
+body{
+      background-image:url(foret.jpg);
+}
+

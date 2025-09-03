@@ -1,0 +1,25 @@
+body{
+    background-image: url(grandpiano.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.passionnee{
+    font-size: 30px;
+    color:rgba(214, 24, 33, 0.808)
+}
+.personnalite{
+    font-size: 35px;
+    color: rgb(126, 44, 44);
+}
+.atouts{
+    font-size: 25px;
+    color: blueviolet;
+}
+.titre{
+     color: rgb(236, 20, 139);
+    text-align: center;
+    font-size: 50px;
+
+
+
+}

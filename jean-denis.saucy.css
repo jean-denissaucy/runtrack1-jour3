@@ -1,0 +1,33 @@
+.nom {
+    color: rgb(193, 13, 13);
+    text-align: center;
+    font-style: oblique;
+}
+.p{
+    color: rgb(0, 255, 234);
+    font-style: oblique;
+    
+}
+ul{
+    font-style: italic;
+    color: rgb(0, 255, 234);
+}
+body{
+    background-image:url(forest.jpg) ;
+}
+h2{
+    font-style: italic;
+    color: brown;
+    text-shadow: 8px 8px 8px ;
+    
+}
+h3{
+    font-style: oblique;
+    font-style: italic;
+    color: rgba(0, 255, 234);
+    text-decoration-line: underline;
+    
+}
+.suivante{
+    color: black;
+}

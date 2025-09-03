@@ -1,0 +1,47 @@
+h1 {
+text-align: center;
+}
+
+body {
+  background: conic-gradient(from 90deg at 50% 50%, #41c9c6, #83c0e1, #538ca7);
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.sous-titres
+{
+text-align: center;
+}
+
+.liste
+{
+  text-indent: 50px;
+  line-height: 1.8;
+}
+
+.lien {
+justify-content: center;
+display: flex;
+line-height: 1.8;
+}
+
+.globe {
+    float: right;
+  width: 150px;   
+  height: auto;  
+}
+
+.art {
+    width: 150px;   
+    height: auto; 
+     display: block;
+  
+}
+
+.cinema {
+  width: 250px;   
+  height: auto; 
+  display: block;
+  margin: auto;
+}
+
+

@@ -1,0 +1,31 @@
+ul{
+font-style: italic;
+font-weight: 100%;
+color: rgb(13, 13, 66);
+font-size: x-large;
+line-height: 100px;
+text-shadow: 8px 8px 8px;
+text-align: center;
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-weight: 200%;
+    color: aqua;
+    text-decoration-line: underline;
+    text-shadow: 4px 4px 4px black;
+}
+
+
+.bali {
+    background-image: url('bali.jpg');
+    background-position: absolute;;
+    overflow: hidden;
+    z-index: -1
+}
+
+.mario-champi {
+    visibility: hidden;
+}
+
